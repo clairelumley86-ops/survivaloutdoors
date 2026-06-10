@@ -1,0 +1,13 @@
+
+body{margin:0;font-family:Arial,sans-serif;background:#efe9dd;color:#222}
+nav{background:#182318;color:#fff;padding:18px 30px;display:flex;justify-content:space-between}
+nav a{color:#fff;text-decoration:none;margin-left:15px}
+.hero{height:85vh;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee') center/cover;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff}
+.hero-box{background:rgba(0,0,0,.25);padding:25px;border-radius:12px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;padding:30px}
+.card,.panel{background:#fff;padding:20px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.panel{max-width:1000px;margin:30px auto}
+button,.btn{background:#556b2f;color:#fff;border:none;padding:10px 16px;border-radius:6px;cursor:pointer;text-decoration:none}
+.cart-item{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd;padding:10px 0}
+.qty{display:flex;gap:8px;align-items:center}
+input,select{width:100%;padding:12px;margin:8px 0}
